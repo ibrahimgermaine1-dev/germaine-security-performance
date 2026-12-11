@@ -1,0 +1,20 @@
+{
+  "skills": [
+    {
+      "name": "germaine-security-performance",
+      "version": "1.0.0",
+      "files": [
+        "SKILL.md",
+        "README.md",
+        "LICENSE",
+        "references/HTML_DESIGN_SPEC.md",
+        "references/HTML_REPORT_SPEC.md",
+        "references/ISSUE_SCHEMA.md",
+        "references/PERFORMANCE_CHECKLIST.md",
+        "references/SCANNING_METHODOLOGY.md",
+        "references/SECURITY_CHECKLIST.md",
+        "templates/audit-ledger.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+---
+description: Evidence-backed security and performance audit, hardening, and HTML architecture report
+globs: **
+alwaysApply: false
+---
+
+When asked to security-scan, harden, hack-proof, profile or audit any web app, site, API or
+mobile app, read `SKILL.md` in this skill folder in full and follow its phases. Never fix
+before the Phase 3 approval gate; every verdict needs line-by-line evidence; fix exactly one
+issue at a time with a re-test and regression check; re-run the full scan before completion.
